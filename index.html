@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Letreiro, sites e aplicativos</title>
+<meta name="claude:search" content="Site de apresentação de um serviço de criação de sites, lojas virtuais, cardápios digitais e aplicativos para empresas, restaurantes e lojas. A pessoa troca o ramo da vitrine, testa um cardápio digital e monta um pedido de orçamento. Visual de fachada de comércio, em amarelo, azul e vermelho. Landing page de agência digital.">
+<meta name="description" content="Criação de sites, lojas virtuais, cardápios digitais e aplicativos para empresas, restaurantes, lojas e e-commerce. Peça seu orçamento pelo WhatsApp.">
+<meta property="og:title" content="Letreiro, sites e aplicativos">
+<meta property="og:description" content="Sites, lojas virtuais, cardápios digitais e aplicativos para o seu negócio.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#ffc928">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio"><img src="icone.svg" alt="" width="36" height="36"><span data-marca>Letreiro</span></a>
+  <button id="abrir-menu" class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="#servicos">O que fazemos</a>
+    <a href="#cardapio">Teste um cardápio</a>
+    <a href="#projeto">Projeto no ar</a>
+    <a href="#como">Como funciona</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a class="botao escuro" href="#orcamento">Pedir orçamento</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<section id="inicio" class="faixa heroi">
+  <div class="heroi-texto">
+    <h1>Sites e aplicativos que abrem as portas do seu negócio na internet</h1>
+    <p>Criamos sites, lojas virtuais, cardápios digitais e aplicativos para empresas, restaurantes, lojas e e-commerce. Do primeiro desenho até estar no ar.</p>
+    <div class="acoes">
+      <a class="botao escuro" href="#orcamento">Pedir orçamento</a>
+      <a class="botao linha" href="#cardapio">Testar um exemplo</a>
+    </div>
+    <fieldset class="ramos">
+      <legend>Veja a vitrine do seu ramo</legend>
+      <div id="ramos"></div>
+    </fieldset>
+  </div>
+
+  <div class="rua">
+    <div class="fachada" id="fachada">
+      <div class="placa" id="placa"></div>
+      <div class="toldo" aria-hidden="true"></div>
+      <div class="vitrine">
+        <div class="barra" aria-hidden="true"><i></i><i></i><i></i><span id="url"></span></div>
+        <div class="tela" id="tela" aria-live="polite"></div>
+      </div>
+      <div class="celular" id="celular" aria-hidden="true"></div>
+    </div>
+    <p class="nota">Negócios fictícios, criados como exemplo.</p>
+  </div>
+</section>
+
+<section id="servicos" class="faixa">
+  <h2>O que a gente cria para você</h2>
+  <div class="servicos" id="lista-servicos"></div>
+</section>
+
+<section id="cardapio" class="faixa azul">
+  <div class="demo">
+    <div class="demo-texto">
+      <h2>Faça um pedido neste cardápio</h2>
+      <p>É assim que o seu cliente compra: escolhe os itens no celular, confere o total e o pedido chega pronto no WhatsApp do restaurante. Sem anotar nada à mão.</p>
+      <div class="conversa">
+        <p class="conversa-titulo">O que chega para o restaurante</p>
+        <pre id="mensagem-pedido"></pre>
+      </div>
+      <a class="botao amarelo" href="#orcamento" data-escolher="Cardápio digital">Quero um cardápio assim</a>
+    </div>
+    <div class="aparelho">
+      <div class="app">
+        <div class="app-topo"><strong>Forno da Vila</strong><span>Cardápio de exemplo</span></div>
+        <div class="abas" id="abas" role="group" aria-label="Categorias"></div>
+        <div class="itens" id="itens"></div>
+        <div class="app-pe">
+          <div class="entrega" role="group" aria-label="Como receber">
+            <button type="button" data-entrega="Entrega" aria-pressed="true">Entrega</button>
+            <button type="button" data-entrega="Retirada" aria-pressed="false">Retirada</button>
+          </div>
+          <div class="total"><span id="qtd"></span><strong id="total"></strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projeto" class="faixa">
+  <div class="projeto">
+    <a class="quadro" href="https://usesantamalha.com.br/linha?l=uniformes" target="_blank" rel="noopener">
+      <img src="santa-malha.jpg" width="1440" height="643" loading="lazy" alt="Página de uniformes da loja Santa Malha">
+    </a>
+    <div>
+      <h2>Santa Malha: loja virtual própria, já no ar</h2>
+      <p>Loja de camisetas com domínio próprio, feita sem plataforma mensal de loja.</p>
+      <ul class="lista">
+        <li>Pagamento com Pix e cartão dentro do site</li>
+        <li>Endereço preenchido pelo CEP e cálculo de frete</li>
+        <li>Sistema de gestão com estoque, custos, vendas e caixa</li>
+        <li>Página de uniformes com atendimento pelo WhatsApp</li>
+      </ul>
+      <a class="botao linha" href="https://usesantamalha.com.br" target="_blank" rel="noopener">Visitar a loja</a>
+    </div>
+  </div>
+</section>
+
+<section id="como" class="faixa amarelo-fundo">
+  <h2>Da conversa ao site no ar</h2>
+  <ol class="passos">
+    <li><h3>Conversa</h3><p>Você conta como o negócio funciona e o que precisa resolver.</p></li>
+    <li><h3>Proposta</h3><p>Você recebe por escrito o que será feito, o valor e o prazo.</p></li>
+    <li><h3>Criação</h3><p>Você vê uma prévia funcionando e pede os ajustes antes de publicar.</p></li>
+    <li><h3>No ar</h3><p>O site é publicado no seu endereço e você aprende a usar.</p></li>
+  </ol>
+</section>
+
+<section id="orcamento" class="faixa vermelho">
+  <div class="orcamento">
+    <form id="form">
+      <h2>Monte seu pedido de orçamento</h2>
+      <fieldset><legend>O que você precisa?</legend><div class="opcoes" id="op-servico"></div></fieldset>
+      <fieldset><legend>Qual é o seu ramo?</legend><div class="opcoes" id="op-ramo"></div></fieldset>
+      <fieldset><legend>Para quando?</legend><div class="opcoes" id="op-prazo"></div></fieldset>
+      <div class="campos">
+        <label for="nome">Seu nome<input id="nome" autocomplete="name" maxlength="60"></label>
+        <label for="negocio">Nome do negócio<input id="negocio" autocomplete="organization" maxlength="60"></label>
+      </div>
+      <label for="detalhes">Conte um pouco da ideia<textarea id="detalhes" rows="3" maxlength="600"></textarea></label>
+    </form>
+    <aside class="resumo">
+      <h3>Sua mensagem</h3>
+      <pre id="mensagem-orcamento" aria-live="polite"></pre>
+      <a id="enviar" class="botao amarelo" target="_blank" rel="noopener" href="#">Enviar pelo WhatsApp</a>
+      <p>O WhatsApp abre com o texto pronto. Você confere antes de enviar.</p>
+    </aside>
+  </div>
+</section>
+
+<section id="duvidas" class="faixa">
+  <div class="duvidas">
+    <h2>Dúvidas comuns</h2>
+    <div>
+      <details open><summary>Quanto custa um site?</summary><p>Depende do tamanho e das funções. Uma página única de apresentação custa menos que uma loja com pagamento e estoque. Monte o pedido acima e você recebe uma proposta com valor fechado.</p></details>
+      <details><summary>Preciso já ter um domínio?</summary><p>Não. Se você ainda não tem um endereço, ajudamos a escolher e registrar. Se já tem, usamos o seu.</p></details>
+      <details><summary>O site funciona no celular?</summary><p>Sim. Todo projeto é desenhado para celular e computador desde o começo.</p></details>
+      <details><summary>Não tenho textos nem fotos. E agora?</summary><p>Você conta sobre o negócio e a gente organiza os textos com você. Para as fotos, indicamos o que vale a pena fotografar, mesmo com o celular.</p></details>
+      <details><summary>Site ou aplicativo: do que eu preciso?</summary><p>Para ser encontrado e vender, um site costuma ser o começo. O aplicativo faz sentido quando o cliente ou a equipe usa todo dia, como pedidos frequentes, agendamentos ou controle interno.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="faixa rodape">
+  <a class="marca" href="#inicio"><img src="icone.svg" alt="" width="36" height="36"><span data-marca>Letreiro</span></a>
+  <p>Criação de sites, lojas virtuais, cardápios digitais e aplicativos.</p>
+  <nav aria-label="Rodapé"><a href="#servicos">O que fazemos</a><a href="#projeto">Projeto no ar</a><a href="#orcamento">Orçamento</a><a href="#duvidas">Dúvidas</a></nav>
+</footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
